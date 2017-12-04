@@ -9,6 +9,7 @@ No pre-requisites are needed to follow the tutorial, but some hardware is:
 * _Ethernet2_ Arduino library (it can be downloaded with the Arduino IDE if you're using the latest version)
 * USB A cable
 * Ethernet CAT6 cable
+* A Modem, Router, or Switch (be sure your connection is open: has no firewall and doesn't need access credentials)
 
 If you cannot find the _Arduino Ethernet Shield V2_, you can follow the tutorial using a combination of
 * [Arduino Ethernet Shield](https://store.arduino.cc/arduino-ethernet-rev3-without-poe)
