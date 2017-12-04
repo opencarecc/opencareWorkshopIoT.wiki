@@ -8,4 +8,4 @@
 ![sketch01 serial monitor](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/sketch01_serialmonitor.png?raw=true)
 * Congratulations, you have connected to the internet :P
 
-_**[Step 2 - Let's add interaction >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Step-2---Let's-add-interaction)**_
+_**[Step 2 - Let's add interaction >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Step-2-Let's-add-interaction)**_
