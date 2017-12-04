@@ -7,6 +7,8 @@ No pre-requisites are needed to follow the tutorial, but some hardware is:
 * Tinkerkit Potentiometer module (or other Analog sensor module)
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 * _Ethernet2_ Arduino library (it can be downloaded with the Arduino IDE if you're using the latest version)
+* USB A cable
+* Ethernet CAT6 cable
 
 If you cannot find the _Arduino Ethernet Shield V2_, you can follow the tutorial using a combination of
 * Arduino Ethernet Shield
