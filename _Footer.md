@@ -1,1 +1,0 @@
-[Getting to know the hardware and software >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Getting-to-know-the-hardware-and-software)
