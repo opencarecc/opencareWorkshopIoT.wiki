@@ -1,4 +1,4 @@
-* Go to [ifttt.com](http://ifttt.com) and create a new account
+* Go to [ifttt.com](https://ifttt.com) and create a new account
 ![ifttt](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/ifttt01.png?raw=true)
 * Click on "My Applets"
 * And "New Applet" button
