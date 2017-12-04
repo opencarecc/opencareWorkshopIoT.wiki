@@ -1,4 +1,4 @@
-* Go to ifttt.com and create a new account
+* Go to [ifttt.com](http://ifttt.com) and create a new account
 ![ifttt](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/ifttt01.png?raw=true)
 * Click on "My Applets"
 * And "New Applet" button
@@ -30,7 +30,7 @@
 ![documentation](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/ifttt14.png?raw=true)
 * Copy the Key
 ![webhooks key](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/ifttt15.png?raw=true)
-* Open Sketch03
+* Open [Sketch03](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/sketches/sketch03/sketch03.ino)
 * Add your code (MAC address)
 ![sketch03](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/sketch03.png?raw=true)
 * Paste the KEY in IFTTT_Key
