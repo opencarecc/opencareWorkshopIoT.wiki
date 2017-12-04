@@ -16,4 +16,4 @@
 * If you chose to use the sketches in the "Sketches_w_TinkerLib" folder with the related hardware, you need to search and install the "Ethernet" library and to manually install the "TinkerKit" library found [here](https://github.com/opencarecc/opencareWorkshopIoT/tree/wiki_pics/sketches_w_TinkerLib) by clicking the "Add .ZIP Library"
 
 
-_**[Step 1 - Hello World! >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Step-1---Hello-World!)**_
+_**[Step 1 - Hello World! >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Step-1-Hello-World!)**_
