@@ -1,6 +1,6 @@
 * Connect Tinkerkit LED module to OUT6
 ![connect LED](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/LED.png?raw=true)
-* Open Sketch01
+* Open [Sketch01](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/sketches/sketch01/sketch01.ino)
 * Add your code (MAC address)
 * And Upload to the board
 ![sketch01](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/sketch01.png?raw=true)
