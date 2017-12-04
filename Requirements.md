@@ -17,3 +17,5 @@ If you cannot find the _Arduino Ethernet Shield V2_, you can follow the tutorial
 * _Tinkerkit_ library (it can be found [here](https://github.com/opencarecc/opencareWorkshopIoT/tree/master/sketches_w_TinkerLib))
 
 Just be sure to use the sketches in [this folder](https://github.com/opencarecc/opencareWorkshopIoT/tree/master/sketches_w_TinkerLib) if you choose the hardware from the second option.
+
+_**[Getting to know the hardware and software >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Getting-to-know-the-hardware-and-software)**_
