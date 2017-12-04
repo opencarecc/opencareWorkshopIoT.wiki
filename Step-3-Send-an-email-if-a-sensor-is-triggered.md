@@ -40,6 +40,6 @@
 * Open Serial Monitor
 * Push the button!
 ![sketch03 serial monitor](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/sketch03_serialmonitor.png?raw=true)
-* Now go check your Inbox (of the email you used to register to IFTTT) you got mail :)
+* Now go check your Inbox (of the email you used to register to IFTTT), YOU GOT MAIL :)
 
 _**[Step 4 - Send an email with sensor values if a sensor is triggered >](https://github.com/opencarecc/opencareWorkshopIoT/wiki/Step-4-Send-an-email-with-sensor-values-if-a-sensor-is-triggered)**_
