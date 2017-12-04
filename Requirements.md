@@ -11,7 +11,7 @@ No pre-requisites are needed to follow the tutorial, but some hardware is:
 * Ethernet CAT6 cable
 
 If you cannot find the _Arduino Ethernet Shield V2_, you can follow the tutorial using a combination of
-* Arduino Ethernet Shield
+* [Arduino Ethernet Shield](https://store.arduino.cc/arduino-ethernet-rev3-without-poe)
 * Arduino TinkerKit Shield
 * _Ethernet_ library (it can be downloaded with the Arduino IDE if you're using the latest version)
 * _Tinkerkit_ library (it can be found [here](https://github.com/opencarecc/opencareWorkshopIoT/tree/master/sketches_w_TinkerLib))
