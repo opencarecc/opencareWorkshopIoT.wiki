@@ -1,1 +1,11 @@
 Welcome to the opencareWorkshopIoT wiki!
+
+Here you will find all the info and a step by step guide to build a Remote Monitoring Device, just as we did during the _Care Solutions in the Internet of Things_ sessions.
+
+* Requirements
+* Getting to know the hardware
+* Step 1 - Hello World!
+* Step 2 - Let's add interaction
+* Step 3 - Send an email if a sensor is triggered (IFTTT)
+* Step 4 - Send an email with sensor values if a sensor is triggered (IFTTT and Analog values)
+_* Step 5 - Activate an actuator when a software button is triggered (coming soon)_
