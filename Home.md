@@ -9,3 +9,5 @@ Here you will find all the info and a step by step guide to build a Remote Monit
 * Step 3 - Send an email if a sensor is triggered (IFTTT)
 * Step 4 - Send an email with sensor values if a sensor is triggered (IFTTT and Analog values)
 * _Step 5 - Activate an actuator when a software button is triggered (coming soon)_
+
+![remote monitoring device](https://github.com/opencarecc/opencareWorkshopIoT/blob/wiki_pics/wiki_pics/esempio3.png?raw=true)
